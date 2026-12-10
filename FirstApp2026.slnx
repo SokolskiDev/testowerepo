@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../ConsoleApp5/ConsoleApp5.csproj" Id="1c1d8bd6-028b-4dd0-9e88-00dc0061203d" />
+  <Project Path="../Obiekty/Obiekty.csproj" Id="0d55938f-2581-4395-9b2a-bfa48cbb2f4a" />
   <Project Path="FirstApp2026.csproj" />
 </Solution>
